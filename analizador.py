@@ -66,7 +66,7 @@ def generar_reporte_auditoria(datos_log):
     """
     
     response = client.models.generate_content(
-        model='gemini-2.5-flash',
+        model='gemini-2.0-flash',
         contents=prompt
     )
     return response.text
